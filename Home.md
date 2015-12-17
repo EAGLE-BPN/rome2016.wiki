@@ -38,3 +38,4 @@ STRUCTURE AND ORGANIZATION OF PAPERS TO BE CONFIRMED
 * paper 21: has cropped images in the submitted doc, full images in tex. check what they have sent has images
 * paper 28 still NOT UPDATED
 * paper 31 image too long
+* images need to be placed side by side in paper 40, see doc file.
