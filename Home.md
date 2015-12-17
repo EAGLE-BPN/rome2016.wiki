@@ -27,7 +27,7 @@ once first, bibliography and second are done, compile all and rename files, then
 ##notes
 * paper 10 needs thorough revision as many oddities occur.
 * paper 43: are all images there?
-* 
+* paper 21: has cropped images in the submitted doc, full images in tex. check what they have sent has images
 
 ## not to self 
 WHY HAVE ALL CONTRIBUTORS ENTIRELY IGNORED ANY CONVENTION? EVEN THE MORE BASIC ONES?
