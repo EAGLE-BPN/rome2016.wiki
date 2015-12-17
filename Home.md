@@ -21,6 +21,7 @@ adding links
 emphasis on latin 
 change links to point at photos provided
 aggiornare nocive
+check footnotes always after punctuation
 
 ##process
 once first, bibliography and second are done, compile all and rename files, then move files to pdf folder and uncomment main.txt
