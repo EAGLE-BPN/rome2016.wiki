@@ -16,6 +16,7 @@
 * ask authors to check it in Zotero?
 
 ##second round
+internal refs
 adding links
 emphasis on latin 
 change links to point at photos provided
