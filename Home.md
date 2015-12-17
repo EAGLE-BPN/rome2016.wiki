@@ -35,7 +35,7 @@ images need to be adapted in size. there are features, as boxes around portions 
 * move files to pdf folder and uncomment main.txt
 * add posters in pdf and insert them in main
 * introduction
-* keynote speker abstracts
+* [keynote speker abstracts](https://goo.gl/EMdbzX)
 * LIST OF ABBREVIATIONS? checkout the ones in paper 24
 * STRUCTURE AND ORGANIZATION OF PAPERS TO BE CONFIRMED, but can be based on the proposal on [Google Drive](https://goo.gl/2kSFwA)
 
