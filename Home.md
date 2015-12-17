@@ -26,10 +26,11 @@ check footnotes always after punctuation
 ##process
 once first, bibliography and second are done, compile all and rename files, then move files to pdf folder and uncomment main.txt
 
+LIST OF ABBREVIATIONS? checkout the ones in paper 24
+STRUCTURE AND ORGANIZATION OF PAPERS TO BE CONFIRMED
+
+
 ##notes
 * paper 10 needs thorough revision as many oddities occur.
 * paper 43: are all images there?
 * paper 21: has cropped images in the submitted doc, full images in tex. check what they have sent has images
-
-## note to self 
-WHY HAVE ALL CONTRIBUTORS ENTIRELY IGNORED ANY CONVENTION? EVEN THE MORE BASIC ONES?
