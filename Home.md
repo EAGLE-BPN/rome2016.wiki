@@ -35,3 +35,4 @@ STRUCTURE AND ORGANIZATION OF PAPERS TO BE CONFIRMED
 * paper 10 needs thorough revision as many oddities occur.
 * paper 43: are all images there?
 * paper 21: has cropped images in the submitted doc, full images in tex. check what they have sent has images
+* paper 28 still NOT UPDATED
