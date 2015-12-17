@@ -1,33 +1,33 @@
-Pietro
-#first round corrections
+#doc to tex
+##first round corrections
+* sections
+* images
+* lists
+* urls
+* ``''
+* cite e biblio ids
+* nocite
+* noindent
+* footnotes
 
-sections
-images
-lists
-urls
-``''
-cite e biblio ids
-nocite
-noindent
-footnotes
 
-
-#bibliography
+##bibliography
 * all titles entered
 * ask authors to check it in Zotero?
 
-#second round
+##second round
 adding links
 emphasis on latin 
 change links to point at photos provided
 aggiornare nocive
 
-#process
+##process
 once first, bibliography and second are done, compile all and rename files, then move files to pdf folder and uncomment main.txt
 
-#note
+##notes
 * paper 10 needs thorough revision as many oddities occur.
 * paper 43: are all images there?
+* 
 
-
-# WHY HAVE ALL ENTIRELY IGNORED ANY CONVENTION? EVEN THE MORE BASIC ONES?
+## not to self 
+WHY HAVE ALL CONTRIBUTORS ENTIRELY IGNORED ANY CONVENTION? EVEN THE MORE BASIC ONES?
