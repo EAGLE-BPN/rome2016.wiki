@@ -20,6 +20,7 @@ images need to be adapted in size. there are features, as boxes around portions 
 * all titles entered
 * ask authors to check it in Zotero?
 * many forthcoming publications. fix the bibtex not to render date as ???? but as forthcoming (there should be a specific field)
+* not sure citep and citet usage is consistent throughout the work
 
 ##second round
 * internal refs
