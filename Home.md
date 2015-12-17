@@ -10,6 +10,8 @@
 * noindent
 * footnotes
 
+## images
+images need to be adapted in size. there are features, as boxes around portions which did not survive in tex. eg. fig:9 in paper 40. these need to be fixed
 
 ##bibliography
 * all titles entered
