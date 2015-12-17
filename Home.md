@@ -22,18 +22,21 @@ images need to be adapted in size. there are features, as boxes around portions 
 * many forthcoming publications. fix the bibtex not to render date as ???? but as forthcoming (there should be a specific field)
 
 ##second round
-internal refs
-adding links
-emphasis on latin 
-change links to point at photos provided
-aggiornare nocive
-check footnotes always after punctuation
+* internal refs
+* adding links to inscriptions, places, etc.
+* emphasis on latin
+* emphasis / bold on words with emphasis in original 
+* change links to point at photos provided
+* check footnotes always after punctuation
 
 ##process
-once first, bibliography and second are done, compile all and rename files, then move files to pdf folder and uncomment main.txt
-
-LIST OF ABBREVIATIONS? checkout the ones in paper 24
-STRUCTURE AND ORGANIZATION OF PAPERS TO BE CONFIRMED
+* once first, bibliography and second are done, compile all and rename files
+* move files to pdf folder and uncomment main.txt
+* add posters in pdf and insert them in main
+* introduction
+* keynote speker abstracts
+* LIST OF ABBREVIATIONS? checkout the ones in paper 24
+* STRUCTURE AND ORGANIZATION OF PAPERS TO BE CONFIRMED, but can be based on the proposal on [Google Drive](https://goo.gl/2kSFwA)
 
 
 ##notes
