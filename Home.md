@@ -17,6 +17,7 @@ looks like we have only titles of 2-4 lines...
 images need to be adapted in size. there are features, as boxes around portions which did not survive in tex. eg. fig:9 in paper 40. these need to be fixed
 
 ##bibliography
+* I belive sap does not handle all types of entries in bibtex. e.g. encyclopedic entries and newspaper articles, blogs, etc.
 * all titles entered
 * ask authors to check it in Zotero?
 * many forthcoming publications. fix the bibtex not to render date as ???? but as forthcoming (there should be a specific field)
