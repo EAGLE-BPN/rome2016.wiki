@@ -49,3 +49,15 @@ images need to be adapted in size. there are features, as boxes around portions 
 * paper 28 still NOT UPDATED
 * paper 31 image too long
 * images need to be placed side by side in paper 40, see doc file.
+
+## Postprocessing and Check
+### Mambrini
+* 21. De Vido et al
+* 22. Sarullo et al
+* 31. Prag et al
+* 32. Sgarlata
+* 28. Rocco
+* 40. Felle
+* 43. Benefiel et al
+* CNR. Mannocci et al
+* XX. Prandoni et al
