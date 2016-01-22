@@ -55,8 +55,8 @@ images need to be adapted in size. there are features, as boxes around portions 
 *  ~~21.De Vido et al~~
 *  ~~22. Sarullo et al~~
 * ~~31. Prag et al~~
-* 32. Sgarlata
-* 28. Rocco
+* ~~32. Sgarlata~~
+* ~~28. Rocco~~
 * 40. Felle
 * 43. Benefiel et al
 * CNR. Mannocci et al
