@@ -59,5 +59,5 @@ images need to be adapted in size. there are features, as boxes around portions 
 * ~~28. Rocco~~
 * ~~40. Felle~~
 * ~~43. Benefiel et al~~
-* CNR. Mannocci et al
-* XX. Prandoni et al
+* ~~CNR. Mannocci et al~~
+* ~~XX. Prandoni et al~~
